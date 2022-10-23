@@ -29,6 +29,10 @@ First the steps below have to be completed:
   - VSCode LiveServer simplest solution.
   - Apache/ NGINX
 
+## Notes
+
+- Phone does not display block... try tommorow
+
 
 
 ### Additional 
