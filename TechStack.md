@@ -31,7 +31,7 @@ First the steps below have to be completed:
 
 ## Notes
 
-- Phone does not display block... try tommorow
+- Phone does not display block... try tomorrow
 
 
 
