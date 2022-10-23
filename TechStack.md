@@ -7,6 +7,8 @@
 
 Getting Started [WebXR application](https://developers.google.com/ar/develop/webxr/hello-webxr)
 
+First the steps below have to be completed:
+
 ### Phone preparation
 
 - [ ] Check if phone is supported: [Supported devices](https://developers.google.com/ar/devices)
