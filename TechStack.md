@@ -5,7 +5,7 @@
 
 ## ARCore / WebXR (Google)
 
-Getting Started [WebXR application]
+Getting Started [WebXR application](https://developers.google.com/ar/develop/webxr/hello-webxr)
 
 ### Phone preparation
 
