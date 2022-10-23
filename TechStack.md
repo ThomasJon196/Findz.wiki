@@ -25,7 +25,9 @@ First the steps below have to be completed:
 - [ ] Set up [port forwarding](https://developer.chrome.com/docs/devtools/remote-debugging/local-server/#port-forwarding) for phone: [WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
   - required if no public dev-server available. (either TLS secured connection (https:) or localhost.) localhost requires port forwarding through USB.
 
-
+- [ ] Run local server on connected port
+  - VSCode LiveServer simplest solution.
+  - Apache/ NGINX
 
 
 
