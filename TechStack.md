@@ -17,3 +17,8 @@
 - [ ] [Remote debugging setup](https://developer.chrome.com/docs/devtools/remote-debugging/)
   - Access phone via chrome-devtools. (Opening websites/ inspect/ debug)
   - Link `chrome://inspect/#devices`
+
+
+### Additional 
+
+- Create QR-Codes for easy to distribute URL's
