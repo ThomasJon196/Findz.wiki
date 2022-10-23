@@ -8,6 +8,8 @@
 1. Check if phone is supported: [Supported devices](https://developers.google.com/ar/devices)
 
 2. Set up port forwarding for phone: [WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
+  - required if no public dev-server available. (either TLS secured connection (https:) or localhost.) localhost requires port forwarding through USB.
+
 
 ### Phone preparation
 
