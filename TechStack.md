@@ -11,9 +11,9 @@
 
 ### Phone preparation
 
-- Enable developer mode & debugging via USB [here](https://developer.android.com/studio/debug/dev-options) 
+- [ ] Enable developer mode & debugging via USB [here](https://developer.android.com/studio/debug/dev-options) 
   - additional options include adding dev-tools to phone homescreen. You may want to disable dev mode in some situations.
 
-- [Remote debugging setup](https://developer.chrome.com/docs/devtools/remote-debugging/)
+- [ ] [Remote debugging setup](https://developer.chrome.com/docs/devtools/remote-debugging/)
   - Possible to use phone via chrome-devtools. (Opening websites/ inspect/ debug)
   - Link `chrome://inspect/#devices`
