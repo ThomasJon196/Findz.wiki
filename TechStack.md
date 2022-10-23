@@ -16,4 +16,4 @@
 
 - [Remote debugging setup](https://developer.chrome.com/docs/devtools/remote-debugging/)
   - Possible to use phone via chrome-devtools. (Opening websites/ inspect/ debug)
-  - `chrome://inspect/#devices`
+  - Link `chrome://inspect/#devices`
