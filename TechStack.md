@@ -11,5 +11,5 @@
 
 ### Phone preparation
 
-- Enable developer mode & debugging via USB [here](https://developer.android.com/studio/debug/dev-options)
+- Enable developer mode & debugging via USB [here](https://developer.android.com/studio/debug/dev-options) - additional options include adding dev-tools to phone homescreen.
 
