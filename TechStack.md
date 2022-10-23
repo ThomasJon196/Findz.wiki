@@ -5,6 +5,11 @@
 
 ## ARCore / WebXR (Google)
 
-[Supported devices](https://developers.google.com/ar/devices)
+1. Check if phone is supported: [Supported devices](https://developers.google.com/ar/devices)
 
-[WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
+2. Set up port forwarding for phone: [WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
+
+### Phone preparation
+
+- Enable developer mode & debugging via USB [here](https://developer.android.com/studio/debug/dev-options)
+
