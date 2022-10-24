@@ -3,7 +3,7 @@
 [Converting a Three.js scene to AR using WebXR](https://www.youtube.com/watch?v=BlBj2KgHmoM) 5min
 
 
-## ARCore / WebXR (Google)
+## ARCore / WebXR Device API (Google)
 
   - Identify output devices
   - Translate device movement into usable vectors for application
