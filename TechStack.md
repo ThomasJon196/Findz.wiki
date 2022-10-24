@@ -5,6 +5,10 @@
 
 ## ARCore / WebXR (Google)
 
+  - Identify output devices
+  - Translate device movement into usable vectors for application
+  - Render 3D scenes to devices at appropriate frame rate
+
 Getting Started [WebXR application](https://developers.google.com/ar/develop/webxr/hello-webxr)
 
 First the steps below have to be completed:
