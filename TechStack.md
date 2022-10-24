@@ -9,6 +9,7 @@ Hosting application: [Firebase](https://firebase.google.com/) - backend as a ser
   - Identify output devices
   - Translate device movement into usable vectors for application
   - Render 3D scenes to devices at appropriate frame rate
+  - WebXR ->  WebApp; ARCore -> Android APP
 
 Getting Started [WebXR application](https://developers.google.com/ar/develop/webxr/hello-webxr)
 
