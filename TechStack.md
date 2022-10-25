@@ -29,7 +29,7 @@ First the steps below have to be completed:
 - [ ] [Remote debugging setup](https://developer.chrome.com/docs/devtools/remote-debugging/)
   - Access phone via chrome-devtools. (Opening websites/ inspect/ debug)
   - Link `chrome://inspect/#devices`
-
+  - Configure port mapping so that the application server port is mapped to mobile localhost-port
 ### Host requirements
 
 - [ ] Set up [port forwarding](https://developer.chrome.com/docs/devtools/remote-debugging/local-server/#port-forwarding) for phone: [WebXR requirements](https://developers.google.com/ar/develop/webxr/requirements)
