@@ -6,6 +6,8 @@
 
 Hosting application: [Firebase](https://firebase.google.com/) - backend as a service.
 
+[AR.js guide](https://3sidedcube.com/en-us/ar-js-a-guide-to-developing-an-augmented-reality-web-app/#:~:text=it%20used%20for%3F-,AR.,create%20more%20innovative%20digital%20experiences.)
+
 ## ARCore / WebXR Device API (Google)
 
   - Identify output devices
