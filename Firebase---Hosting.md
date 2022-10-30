@@ -8,4 +8,13 @@
   </p>
 </details>
 
+## When to use firebase?
+
+- UI has to react to changes in your database/collections/elements.
+- If all you need is to react to the addition/update of items in a collection or object, Firebase is great. 
+
+## When not to use firebase?
+
+-  If you need extensive queries or have complex relational data, Firebase would be a poor choice for your main database.
+
 
