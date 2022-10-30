@@ -20,3 +20,11 @@
 -  If you need extensive queries or have complex relational data, Firebase would be a poor choice for your main database.
 
 
+## How to use firebase?
+
+[Tutorial project](https://firebase.google.com/codelabs/firebase-web?authuser=0#2)
+
+Setup:
+
+- Install node.js version > 14.0.0 [Tutorial](https://linuxhint.com/install-nodejs-npm-on-ubuntu-22-04/)
+
