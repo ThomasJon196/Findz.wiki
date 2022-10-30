@@ -28,3 +28,10 @@ Setup:
 
 - Install node.js version > 14.0.0 [Tutorial](https://linuxhint.com/install-nodejs-npm-on-ubuntu-22-04/)
 
+
+
+# Q & A
+
+|||
+|--|--|
+|Whats the difference between Firestore and Cloud storage on firebase?| |
