@@ -1,8 +1,11 @@
 ## Resources
 
+
 [Converting a Three.js scene to AR using WebXR](https://www.youtube.com/watch?v=BlBj2KgHmoM) 5min
 
 [WebXR with AR.js & Firebase](https://arvrjourney.com/xr-tutorial-how-to-build-a-webxr-with-angular-js-ar-js-and-a-frame-js-4ca432038bc2)
+
+[additional Resource: AR with WebXR](https://codelabs.developers.google.com/ar-with-webxr#0)
 
 Hosting application: [Firebase](https://firebase.google.com/) - backend as a service.
 
