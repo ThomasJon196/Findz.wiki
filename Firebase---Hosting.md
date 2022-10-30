@@ -1,4 +1,4 @@
-## What does firebase?
+## What is/does firebase?
 
 - Build scalable applications in the cloud.
 - <details>
@@ -9,6 +9,14 @@
 
   </p>
 </details>
+- Firebase SDK(Softw. Dev. Kit) libraries are imported into JavaScript Code:
+  
+  Services include:
+  - Firebase Authentication
+  - Cloud Firestore
+  - Cloud Storage
+  - Cloud Messaging
+  - Performance Monitoring,
 
 ## When to use firebase?
 
@@ -24,9 +32,11 @@
 
 [Tutorial project](https://firebase.google.com/codelabs/firebase-web?authuser=0#2)
 
-Setup:
+Requirements:
 
+Node.js is required for firebase:
 - Install node.js version > 14.0.0 [Tutorial](https://linuxhint.com/install-nodejs-npm-on-ubuntu-22-04/)
+
 
 
 
