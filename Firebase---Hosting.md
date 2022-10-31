@@ -15,6 +15,7 @@
   - Firebase Authentication
     - Straight forward authentication with google account. [Example](https://firebase.google.com/codelabs/firebase-web?authuser=0#6)
   - Cloud Firestore
+    - Creation of data collections. [Example](https://firebase.google.com/codelabs/firebase-web?authuser=0#7)
   - Cloud Storage
   - Cloud Messaging
   - Performance Monitoring,
