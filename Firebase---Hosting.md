@@ -44,4 +44,5 @@ Node.js is required for firebase:
 
 |||
 |--|--|
-|Whats the difference between Firestore and Cloud storage on firebase?| |
+|Whats the difference between Firestore and Cloud storage on firebase?| **Cloud storage:** Plain file system. No queries. Optimized for download speed. **Firestore:** Database used for querying data. Not used for storing binary data, rather actual values.|
+|When to use Realtime database or Firebase?| Use **realtime databse** when priority is: no advanced querying, synced data, ...|
