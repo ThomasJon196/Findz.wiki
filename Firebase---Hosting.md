@@ -13,6 +13,7 @@
   
   Services include:
   - Firebase Authentication
+    - Straight forward authentication with google account.
   - Cloud Firestore
   - Cloud Storage
   - Cloud Messaging
