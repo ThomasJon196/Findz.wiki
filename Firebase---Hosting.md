@@ -13,7 +13,7 @@
   
   Services include:
   - Firebase Authentication
-    - Straight forward authentication with google account.
+    - Straight forward authentication with google account. [Example](https://firebase.google.com/codelabs/firebase-web?authuser=0#6)
   - Cloud Firestore
   - Cloud Storage
   - Cloud Messaging
